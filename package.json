@@ -2,11 +2,15 @@
   "name": "suitecloud-project",
   "version": "1.0.0",
   "scripts": {
-    "test": "jest"
+    "test": "jest",
+    "lint": "eslint ."
   },
   "devDependencies": {
 	"jest": "30.4.2",
     "@types/jest": "30.0.0",
-    "@oracle/suitecloud-unit-testing": "^1.9.0"
+    "@oracle/suitecloud-unit-testing": "^1.9.0",
+    "eslint": "^10.10.0",
+    "@eslint/js": "^10.0.1",
+    "globals": "^17.12.0"
   }
 }
