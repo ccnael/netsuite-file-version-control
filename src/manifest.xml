@@ -1,13 +1,10 @@
-<!-- 
-  @Author: Your name
-  @Date:   2026-09-15 00:15:27
-  @Last Modified by:   Your name
-  @Last Modified time: 2026-09-15 00:20:48
--->
-<manifest projecttype="SUITEAPP">
-    <publisherid>com.ccnael</publisherid>
-    <projectid>nsfvc</projectid>
-    <projectname>NetSuite File Version Control</projectname>
-    <projectversion>1.0.0</projectversion>
-    <frameworkversion>1.0</frameworkversion>
+<manifest projecttype="ACCOUNTCUSTOMIZATION">
+  <projectname>NetSuite File Version Control</projectname>
+  <frameworkversion>1.0</frameworkversion>
+  <dependencies>
+    <features>
+      <feature required="true">SERVERSIDESCRIPTING</feature>
+      <feature required="false">CRM</feature>
+    </features>
+  </dependencies>
 </manifest>
