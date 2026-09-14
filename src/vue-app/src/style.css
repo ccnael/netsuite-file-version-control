@@ -1,0 +1,86 @@
+/* Tokens live on .fcvc-root, not :root, so nothing leaks into the
+   host NetSuite page once this is injected into a Suitelet. */
+.fcvc-root {
+  --fcvc-bg: #ffffff;
+  --fcvc-surface: #f7f8fa;
+  --fcvc-fg: #1b1f27;
+  --fcvc-fg-muted: #6b7280;
+  --fcvc-border: #dfe3e8;
+  --fcvc-border-subtle: #eef0f3;
+
+  --fcvc-accent: #2c6ecb;
+  --fcvc-accent-soft: #e8f0fc;
+
+  --fcvc-row-hover: #f0f2f5;
+  --fcvc-row-selected: #e8f0fc;
+
+  --fcvc-skeleton: #eceef1;
+  --fcvc-skeleton-hi: #f6f7f9;
+
+  --fcvc-badge-new-bg: #eef2ff;
+  --fcvc-badge-new-fg: #4338ca;
+  --fcvc-badge-new-border: #dce1fb;
+
+  --fcvc-badge-changed-bg: #ecfdf3;
+  --fcvc-badge-changed-fg: #067647;
+  --fcvc-badge-changed-border: #d1fae0;
+
+  --fcvc-badge-skipped-bg: #fff6e6;
+  --fcvc-badge-skipped-fg: #a25b00;
+  --fcvc-badge-skipped-border: #fbe3bd;
+
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--fcvc-fg);
+  background: var(--fcvc-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  .fcvc-root {
+    --fcvc-bg: #16181d;
+    --fcvc-surface: #1d2027;
+    --fcvc-fg: #e6e8ec;
+    --fcvc-fg-muted: #9aa1ad;
+    --fcvc-border: #2c313a;
+    --fcvc-border-subtle: #23272f;
+
+    --fcvc-accent: #74a9f5;
+    --fcvc-accent-soft: #1e2a3d;
+
+    --fcvc-row-hover: #22262e;
+    --fcvc-row-selected: #1e2a3d;
+
+    --fcvc-skeleton: #242830;
+    --fcvc-skeleton-hi: #2d323c;
+
+    --fcvc-badge-new-bg: #21243a;
+    --fcvc-badge-new-fg: #a5b4fc;
+    --fcvc-badge-new-border: #2e3355;
+
+    --fcvc-badge-changed-bg: #16291f;
+    --fcvc-badge-changed-fg: #6ee7a8;
+    --fcvc-badge-changed-border: #1e3a2b;
+
+    --fcvc-badge-skipped-bg: #2e2415;
+    --fcvc-badge-skipped-fg: #fbbf5c;
+    --fcvc-badge-skipped-border: #40301a;
+  }
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}

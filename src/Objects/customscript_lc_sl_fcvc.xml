@@ -1,0 +1,25 @@
+<suitelet scriptid="customscript_lc_sl_fcvc">
+  <description>Renders the FCVC console — the SuiteScripts file tree and version history UI.</description>
+  <isinactive>F</isinactive>
+  <name>FCVC Console</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/fcvc/lc_sl_fcvc.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_lc_sl_fcvc">
+      <allemployees>F</allemployees>
+      <allpartners>F</allpartners>
+      <allroles>T</allroles>
+      <audslctrole></audslctrole>
+      <eventtype></eventtype>
+      <isdeployed>T</isdeployed>
+      <isonline>F</isonline>
+      <loglevel>DEBUG</loglevel>
+      <runasrole>ADMINISTRATOR</runasrole>
+      <status>TESTING</status>
+      <title>FCVC Console</title>
+    </scriptdeployment>
+  </scriptdeployments>
+</suitelet>
