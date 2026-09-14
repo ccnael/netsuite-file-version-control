@@ -1,6 +1,6 @@
 <deploy>
     <files>
-        <path>~/FileCabinet/SuiteApps/com.ccnael.nsfvc/*</path>
+        <path>~/FileCabinet/SuiteScripts/fcvc/*</path>
     </files>
     <objects>
         <path>~/Objects/*</path>
